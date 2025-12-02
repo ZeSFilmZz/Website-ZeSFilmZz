@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Projects — Thuwanon Intang</title>
+<meta name="description" content="Projects — Thuwanon Intang" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="site-overlay" data-page="projects">
+  <header class="header container" role="banner">
+    <div class="brand">
+      <img src="assets/avatar.png" alt="avatar"/>
+      <div>
+        <div class="title">Thuwanon Intang</div>
+        <div class="subtitle">Proprietary Trader • ธุวานนท์ อินแตง</div>
+      </div>
+    </div>
+    <div class="corner-sprite left" aria-hidden="true"></div>
+    <div class="corner-sprite right" aria-hidden="true"></div>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html" data-to="home">Home</a>
+      <a href="projects.html" data-to="projects">Projects</a>
+      <a href="contact.html" data-to="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container" role="main">
+    <h2>Projects</h2>
+    <div class="divider"></div>
+    <section class="grid" aria-label="Projects list">
+      <article class="card" role="article">
+        <img src="assets/icons/coin.png" alt="project thumbnail"/>
+        <h4>BotเทรดCryto</h4>
+        <p>Bot เทรดคริปโตสำหรับ FTX — กลยุทธ์คล้าย Grid เน้น Rebalancing ระหว่าง Crypto กับ Cash.</p>
+        <p style="color:var(--muted);font-size:13px">Tech: Python</p>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <a class="btn" href="https://github.com/ZeSFilmZz/Python/tree/main/FTX_Robot" target="_blank" rel="noopener">View Repo</a>
+          <button class="btn open-project" data-id="p1">Details</button>
+        </div>
+      </article>
+
+      <article class="card" role="article">
+        <img src="assets/icons/adaptive.png" alt="project thumbnail"/>
+        <h4>Adaptive Scalping</h4>
+        <p>EA สำหรับรันใน MT4 เพื่อใช้สอบ prop firm (adaptive scalping).</p>
+        <p style="color:var(--muted);font-size:13px">Tech: MQL4</p>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <a class="btn" href="https://github.com/ZeSFilmZz/MQL4/tree/main/AdapScalp" target="_blank" rel="noopener">View Repo</a>
+          <button class="btn open-project" data-id="p2">Details</button>
+        </div>
+      </article>
+
+      <article class="card" role="article">
+        <img src="assets/icons/meanrev.png" alt="project thumbnail"/>
+        <h4>Mean reversion</h4>
+        <p>EA สำหรับรันใน MT4 เพื่อใช้สอบ prop firm (mean reversion).</p>
+        <p style="color:var(--muted);font-size:13px">Tech: MQL4</p>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <a class="btn" href="https://github.com/ZeSFilmZz/MQL4/tree/main/DMean_reversion" target="_blank" rel="noopener">View Repo</a>
+          <button class="btn open-project" data-id="p3">Details</button>
+        </div>
+      </article>
+
+
+    </section>
+
+    <footer class="footer">© Thuwanon Intang — 2025</footer>
+  </main>
+
+  <div class="modal" data-id="p1" role="dialog" aria-modal="true" aria-labelledby="p1-title">
+    <div class="modal-inner">
+      <button class="close-btn" aria-label="Close">Close</button>
+      <h3 id="p1-title">BotเทรดCryto</h3>
+      <p>Bot เทรดคริปโตสำหรับ FTX — กลยุทธ์คล้าย Grid เน้น Rebalancing ระหว่าง Crypto กับ Cash.</p>
+      <p>Technologies: Python</p>
+      <p>Repository: <a href="https://github.com/ZeSFilmZz/Python/tree/main/FTX_Robot" target="_blank" rel="noopener">https://github.com/ZeSFilmZz/Python/tree/main/FTX_Robot</a></p>
+    </div>
+  </div>
+
+  <div class="modal" data-id="p2" role="dialog" aria-modal="true" aria-labelledby="p2-title">
+    <div class="modal-inner">
+      <button class="close-btn" aria-label="Close">Close</button>
+      <h3 id="p2-title">Adaptive Scalping</h3>
+      <p>EA สำหรับรันใน MT4 เพื่อใช้สอบ prop firm (adaptive scalping).</p>
+      <p>Technologies: MQL4</p>
+      <p>Repository: <a href="https://github.com/ZeSFilmZz/MQL4/tree/main/AdapScalp" target="_blank" rel="noopener">https://github.com/ZeSFilmZz/MQL4/tree/main/AdapScalp</a></p>
+    </div>
+  </div>
+
+  <div class="modal" data-id="p3" role="dialog" aria-modal="true" aria-labelledby="p3-title">
+    <div class="modal-inner">
+      <button class="close-btn" aria-label="Close">Close</button>
+      <h3 id="p3-title">Mean reversion</h3>
+      <p>EA สำหรับรันใน MT4 เพื่อใช้สอบ prop firm (mean reversion).</p>
+      <p>Technologies: MQL4</p>
+      <p>Repository: <a href="https://github.com/ZeSFilmZz/MQL4/tree/main/DMean_reversion" target="_blank" rel="noopener">https://github.com/ZeSFilmZz/MQL4/tree/main/DMean_reversion</a></p>
+    </div>
+  </div>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
